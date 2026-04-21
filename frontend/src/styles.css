@@ -1,0 +1,88 @@
+/* ---------- Global Dark Mode ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  background: #0f172a;
+  color: #f1f5f9;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 { color: #f1f5f9; font-weight: 700; margin-bottom: 16px; }
+
+a { text-decoration: none; color: inherit; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  padding: 14px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar-logo { color: #60a5fa; font-weight: 800; font-size: 1.2rem; letter-spacing: -0.5px; }
+.navbar-links { list-style: none; display: flex; gap: 24px; margin: 0; padding: 0; align-items: center; }
+.navbar-links a, .navbar-links li { color: #cbd5e1; font-size: 15px; font-weight: 500; transition: color 0.2s; }
+.navbar-links a:hover { color: #60a5fa; }
+.navbar a { color: #cbd5e1; margin-left: 20px; font-size: 16px; font-weight: 500; }
+.navbar a:hover { color: #60a5fa; }
+
+/* ---------- Page Layout ---------- */
+.page-container {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 20px;
+  background: rgba(30, 41, 59, 0.7);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+.btn:hover { opacity: 0.88; }
+
+/* ---------- Inputs ---------- */
+input, select, textarea {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #f1f5f9;
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+  transition: border 0.2s;
+}
+input:focus, select:focus, textarea:focus { border-color: #3b82f6; }
+input::placeholder, textarea::placeholder { color: #64748b; }
+select option { background: #1e293b; color: #f1f5f9; }
+
+label { font-weight: 600; color: #cbd5e1; }
+
+/* ---------- Cards ---------- */
+.card {
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  color: #f1f5f9;
+}
+.card h3 { color: #60a5fa; margin-bottom: 8px; }
+.card p { color: #94a3b8; font-size: 14px; }
+
+.center { text-align: center; }

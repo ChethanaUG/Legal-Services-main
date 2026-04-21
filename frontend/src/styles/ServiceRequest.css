@@ -1,0 +1,112 @@
+/* ----------- Background Wrapper ----------- */
+.service-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* DARK BACKGROUND */
+  background: linear-gradient(135deg, #0b0f19, #111827, #1f2937);
+  padding: 2rem;
+}
+
+/* ----------- Glass Card ----------- */
+.service-card {
+  width: 480px;
+  padding: 2.5rem;
+
+  /* DARK GLASS */
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(15px);
+
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------- Heading ----------- */
+.service-card h2 {
+  color: #ffffff;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* ----------- Client Name ----------- */
+.client-info {
+  color: #d1d5db;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* ----------- Form Label ----------- */
+.service-card label {
+  color: #e5e7eb;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+  font-size: 1rem;
+}
+
+/* ----------- Dropdown ----------- */
+.service-card select {
+  width: 100%;
+  padding: 14px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+
+  background: #1f2937;
+  color: #e5e7eb;
+
+  font-size: 1rem;
+  outline: none;
+  margin-bottom: 1.5rem;
+}
+
+/* Dropdown options */
+.service-card select option {
+  color: #000;
+}
+
+/* ----------- Submit Button ----------- */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+
+  /* PREMIUM BUTTON */
+  background: linear-gradient(135deg,#6366f1,#3b82f6);
+  color: white;
+
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(99,102,241,0.4);
+}
+
+/* ----------- Message ----------- */
+.message {
+  margin-top: 1rem;
+  color: #cbd5e1;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+}

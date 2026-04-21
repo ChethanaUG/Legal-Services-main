@@ -1,0 +1,92 @@
+.home-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 5rem 2rem;
+
+  /* TRUE DARK BACKGROUND */
+  background: #0b0f19;
+
+  color: #e5e7eb;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Heading */
+.home-header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+}
+
+/* Subtitle */
+.home-header p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #9ca3af;
+}
+
+/* BUTTON */
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: #fff;
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+
+  box-shadow: 0 0 20px rgba(99,102,241,0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 30px rgba(99,102,241,0.7);
+}
+
+/* FEATURES */
+.home-features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 4rem;
+  flex-wrap: wrap;
+}
+
+/* CARDS */
+.feature-item {
+  max-width: 250px;
+
+  background: #111827; /* solid dark card */
+  border: 1px solid rgba(255,255,255,0.08);
+
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.feature-item:hover {
+  transform: translateY(-8px);
+  border-color: #6366f1;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* CARD TITLE */
+.feature-item h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: #f9fafb;
+}
+
+/* CARD TEXT */
+.feature-item p {
+  font-size: 0.95rem;
+  color: #9ca3af;
+}

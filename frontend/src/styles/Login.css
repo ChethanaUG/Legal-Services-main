@@ -1,0 +1,153 @@
+/* Login.css — big colorful background + translucent outer card layout */
+:root{
+  --primary-1: #8b4bd7;
+  --primary-2: #3a90ff;
+  --accent: #ffd27a;
+  --card-glass: rgba(30,41,59,0.85);
+  --card-inner: #1e293b;
+  --muted: #94a3b8;
+  --round: 18px;
+  --shadow-lg: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+html,body,#root {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Large soft gradient background (matches your screenshot) */
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0f1c35 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  color: #f1f5f9;
+}
+
+/* full page wrapper centers content vertically */
+.login-page {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* grid: left heading + right card (becomes stacked on mobile) */
+.login-grid {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 1fr 560px;
+  gap: 40px;
+  align-items: center;
+}
+
+/* left heading style */
+.login-heading h1 {
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 4px 18px rgba(0,0,0,0.5);
+  padding-left: 8px;
+}
+
+/* translucent outer card with soft blur */
+.login-card {
+  background: var(--card-glass);
+  border-radius: var(--round);
+  padding: 34px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+}
+
+/* inner white form panel */
+.form-inner {
+  background: var(--card-inner);
+  border-radius: 12px;
+  padding: 26px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* small heading in the card */
+.form-inner h2 {
+  text-align: center;
+  margin: 0 0 20px;
+  font-size: 24px;
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+/* inputs inside the form */
+.form-inner input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.06);
+  color: #f1f5f9;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+  transition: border 0.2s;
+}
+
+.form-inner input:focus {
+  border-color: #3b82f6;
+}
+
+.form-inner input::placeholder {
+  color: #64748b;
+}
+
+/* login button */
+.form-inner button {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  margin-top: 4px;
+}
+
+.form-inner button:hover {
+  opacity: 0.88;
+}
+
+/* message text */
+.form-inner p.message {
+  margin-top: 16px;
+  color: #f87171;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* stacked on small screens */
+@media (max-width: 900px) {
+  .login-grid { grid-template-columns: 1fr; }
+  .login-heading { text-align: center; margin-bottom: 12px; }
+  .login-card { margin: 0 auto; }
+}
+.login-center {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.login-title {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+

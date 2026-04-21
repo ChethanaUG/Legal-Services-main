@@ -1,0 +1,59 @@
+/* ====== LAWYER DASHBOARD DARK MODE ====== */
+.lawyer-dashboard {
+  padding: 2.5rem 2rem;
+  min-height: calc(100vh - 70px);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0f1c35 100%);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #f1f5f9;
+}
+
+.lawyer-header {
+  margin-bottom: 2rem;
+}
+.lawyer-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.4rem;
+}
+.lawyer-header p { color: #94a3b8; margin: 0; }
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.dash-card {
+  background: rgba(30, 41, 59, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 1.8rem 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+.dash-card:hover { transform: translateY(-4px); }
+
+.dash-card h3 {
+  margin-bottom: 0.5rem;
+  color: #60a5fa;
+  font-size: 1.1rem;
+}
+.dash-card p {
+  color: #94a3b8;
+  margin-bottom: 1.2rem;
+  font-size: 0.9rem;
+}
+.dash-card button {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+.dash-card button:hover { opacity: 0.85; }

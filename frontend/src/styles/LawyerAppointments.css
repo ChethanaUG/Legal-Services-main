@@ -1,0 +1,161 @@
+/* ====== LAWYER APPOINTMENTS – DARK MODE ====== */
+
+.appointments-page {
+  padding: 2.5rem 2rem;
+  min-height: calc(100vh - 70px);
+  color: #f1f5f9;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0f1c35 100%);
+}
+
+.appointments-header h2 { margin: 0 0 6px; font-size: 2rem; color: #fff; }
+
+.top-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0 20px;
+  flex-wrap: wrap;
+}
+
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.chip {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.15s;
+}
+.chip:hover { background: rgba(255,255,255,0.12); color: #f1f5f9; }
+.chip.active {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(59,130,246,0.3);
+}
+
+.search input {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.06);
+  color: #f1f5f9;
+  min-width: 240px;
+  outline: none;
+}
+.search input::placeholder { color: #64748b; }
+
+.error-banner {
+  background: rgba(239,68,68,0.1);
+  color: #f87171;
+  border: 1px solid rgba(239,68,68,0.2);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.appointments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.appointment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border-radius: 12px;
+  background: rgba(30, 41, 59, 0.75);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+.appointment-card:hover { transform: translateY(-2px); }
+
+.ap-left { max-width: 60%; }
+.ap-client { font-weight: 700; color: #60a5fa; margin-bottom: 4px; font-size: 1.05rem; }
+.ap-service { color: #cbd5e1; margin-bottom: 4px; font-size: 0.9rem; }
+.ap-datetime { color: #94a3b8; margin-bottom: 6px; font-size: 0.88rem; }
+.ap-meta { color: #64748b; font-size: 13px; margin-bottom: 4px; }
+.ap-notes { font-size: 13px; color: #94a3b8; margin-top: 6px; }
+
+.ap-right { text-align: right; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
+
+.status-pill {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-transform: capitalize;
+  font-size: 0.78rem;
+}
+.status-pill.pending   { background: rgba(251,191,36,0.15); color: #fbbf24; }
+.status-pill.accepted  { background: rgba(52,211,153,0.15); color: #34d399; }
+.status-pill.completed { background: rgba(99,102,241,0.15); color: #818cf8; }
+.status-pill.rejected  { background: rgba(239,68,68,0.15);  color: #f87171; }
+
+.ap-actions button {
+  margin-left: 6px;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  color: white;
+}
+.btn-accept   { background: rgba(52,211,153,0.8); }
+.btn-reject   { background: rgba(239,68,68,0.8); }
+.btn-complete { background: rgba(99,102,241,0.8); }
+.btn-secondary { background: rgba(255,255,255,0.07); color: #cbd5e1; border-radius: 8px; padding: 7px 12px; font-weight: 600; border: 1px solid rgba(255,255,255,0.1); }
+
+.loader, .empty { margin-top: 20px; color: #64748b; text-align: center; }
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 60;
+}
+.modal {
+  background: #1e293b;
+  border: 1px solid rgba(255,255,255,0.1);
+  width: 480px;
+  max-width: calc(100% - 40px);
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  color: #f1f5f9;
+}
+.modal h3 { margin-top: 0; color: #fff; }
+.modal p { color: #94a3b8; }
+.modal-row { display: flex; gap: 10px; align-items: center; margin-top: 12px; }
+.modal-row input {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.06);
+  color: #f1f5f9;
+  flex: 1;
+}
+.modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; }
+.btn { background: linear-gradient(135deg,#3b82f6,#8b5cf6); color:white; border:none; padding:10px 16px; border-radius:8px; cursor:pointer; font-weight:700; }
+.btn-outline { background: transparent; border: 1px solid rgba(255,255,255,0.15); color: #cbd5e1; padding: 10px 14px; border-radius: 8px; cursor: pointer; }
+
+@media (max-width: 720px) {
+  .top-controls { flex-direction: column; align-items: stretch; }
+  .ap-left { max-width: 100%; }
+  .ap-right { align-items: flex-start; text-align: left; }
+}
